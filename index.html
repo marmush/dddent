@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Дент-Практик — Стоматологическая клиника</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  //шапка меню
+  <header class="header" id="header">
+    <div class="header-inner container">
+      <a href="#hero" class="logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">Дент<em>Практик</em></span>
+      </a>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="#about" class="nav-link">О клинике</a>
+        <a href="#staff" class="nav-link">Сотрудники</a>
+        <a href="#prices" class="nav-link">Цены</a>
+        <a href="#technologies" class="nav-link">Технологии</a>
+        <a href="#contact" class="nav-link">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  //главный экран
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <!-- Decorative SVG tooth pattern -->
+    <div class="hero-pattern"></div>
+    <div class="hero-decor hero-decor--1"></div>
+    <div class="hero-decor hero-decor--2"></div>
+    <div class="hero-decor hero-decor--3"></div>
+    <div class="hero-decor hero-decor--4"></div>
+    <!-- Floating dots -->
+    <div class="hero-dots">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <div class="container hero-content">
+      <p class="hero-eyebrow">Стоматологическая клиника</p>
+      <h1 class="hero-title">Дент<br><em>Практик</em></h1>
+      <p class="hero-sub">Профессиональная стоматология с заботой о каждом пациенте. Современное оборудование, опытные специалисты, комфортное лечение.</p>
+      <div class="hero-actions">
+        <a href="#prices" class="btn btn--primary">Прайс-лист</a>
+        <a href="#contact" class="btn btn--ghost">Контакты</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">15+</span><span class="stat-label">лет опыта</span></div>
+        <div class="stat-sep"></div>
+        <div class="stat"><span class="stat-num">4 000+</span><span class="stat-label">пациентов</span></div>
+        <div class="stat-sep"></div>
+        <div class="stat"><span class="stat-num">4</span><span class="stat-label">специалиста</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Прокрутить вниз</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  //о клинике
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="about-text">
+        <p class="section-label">О клинике</p>
+        <h2 class="section-title">Забота о вашей улыбке — наше призвание</h2>
+        <p>ООО «Дент-Практик» — стоматологическая клиника с многолетней историей и командой высококвалифицированных специалистов. Мы сочетаем передовые технологии с индивидуальным подходом к каждому пациенту.</p>
+        <p>Консультация в нашей клинике бесплатна. Мы используем только сертифицированные материалы и современное диагностическое оборудование, чтобы обеспечить максимально точное и комфортное лечение.</p>
+        <ul class="about-features">
+          <li><span class="feat-icon">✓</span> Бесплатная первичная консультация</li>
+          <li><span class="feat-icon">✓</span> Современная диагностика (КЛКТ, ОПТГ, визиограф)</li>
+          <li><span class="feat-icon">✓</span> Безболезненная анестезия</li>
+          <li><span class="feat-icon">✓</span> Европейские стандарты стерилизации</li>
+        </ul>
+      </div>
+      <div class="about-visual">
+        <div class="about-card">
+          <div class="about-card-inner">
+            <div class="about-icon">🦷</div>
+            <h3>Терапевтическая<br>стоматология</h3>
+            <p>Лечение кариеса, реставрация зубов, эндодонтия</p>
+          </div>
+        </div>
+        <div class="about-card about-card--accent">
+          <div class="about-card-inner">
+            <div class="about-icon">🔬</div>
+            <h3>Современная<br>диагностика</h3>
+            <p>3D-снимки, визиограф, точная диагностика</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  // сотрудники
+  <section class="staff section" id="staff">
+    <div class="container">
+      <p class="section-label">Команда</p>
+      <h2 class="section-title">Наши специалисты</h2>
+      <p class="section-sub">Опытные врачи, которым вы можете доверять</p>
+
+      <div class="staff-grid">
+        <div class="staff-card">
+          <div class="staff-photo-wrap">
+            <img src="photos/VB.jpg" alt="Наумов Виктор Борисович" class="staff-photo">
+            <div class="staff-photo-placeholder" style="display:none">ВН</div>
+          </div>
+          <div class="staff-info">
+            <h3 class="staff-name">Наумов Виктор Борисович</h3>
+            <p class="staff-role">терапевт/ортопед</p>
+            <p class="staff-desc">Опытный специалист в области терапевтической и ортопедической стоматологии, восстановлении формы и функции зубов.</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <div class="staff-photo-wrap">
+            <img src="photos/ab.jpg" alt="Наумов Александр Борисович" class="staff-photo">
+            <div class="staff-photo-placeholder" style="display:none">АН</div>
+          </div>
+          <div class="staff-info">
+            <h3 class="staff-name">Наумов Александр Борисович</h3>
+            <p class="staff-role">терапевт/ортопед</p>
+            <p class="staff-desc">Опытный специалист в области терапевтической и ортопедической стоматологии, восстановлении формы и функции зубов.</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <div class="staff-photo-wrap">
+            <img src="photos/AA.jpeg" alt="Наумов Артемий Александрович" class="staff-photo">
+            <div class="staff-photo-placeholder" style="display:none">АА</div>
+          </div>
+          <div class="staff-info">
+            <h3 class="staff-name">Наумов Артемий Александрович</h3>
+            <p class="staff-role">хирург/имплантолог</p>
+            <p class="staff-desc">Опытный специалист в области хирургической стоматологии, сложного удаления зубов и костной пластики.</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <div class="staff-photo-wrap">
+           <img src="photos/altnavaler.jpeg" alt="Березовикова Алена Валерьевна" class="staff-photo">
+            <div class="staff-photo-placeholder" style="display:none">БА</div>
+          </div>
+          <div class="staff-info">
+            <h3 class="staff-name">Березовикова Алена Валерьевна</h3>
+            <p class="staff-role">пародонтолог</p>
+            <p class="staff-desc">Опытный специалист в области пародонтологии, лечения заболеваний дёсен и слизистой оболочки полости рта.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  //цены
+  <section class="prices section" id="prices">
+    <div class="container">
+      <p class="section-label">Прайс-лист</p>
+      <h2 class="section-title">Стоимость услуг</h2>
+      <p class="section-sub">Актуальные цены, утверждены 01.03.2026. Цены указаны без НДС.</p>
+
+      <div class="price-categories">
+        <button class="price-cat-btn active" data-cat="all">Все услуги</button>
+        <button class="price-cat-btn" data-cat="diagnostics">Диагностика</button>
+        <button class="price-cat-btn" data-cat="anesthesia">Анестезия</button>
+        <button class="price-cat-btn" data-cat="restoration">Реставрация</button>
+        <button class="price-cat-btn" data-cat="endodontics">Эндодонтия</button>
+        <button class="price-cat-btn" data-cat="other">Прочее</button>
+      </div>
+
+      <div class="price-table" id="priceTable">
+
+        <!-- ДИАГНОСТИКА -->
+        <div class="price-group" data-cat="diagnostics">
+          <div class="price-group-header">Диагностика и консультация</div>
+          <div class="price-row">
+            <span class="price-name">Консультация</span>
+            <span class="price-val free">Бесплатно</span>
+          </div>
+          <div class="price-row price-row--parent" data-expandable="xray">
+            <span class="price-name">R-Графия <span class="expand-arrow">▸</span></span>
+            <span class="price-val">—</span>
+          </div>
+          <div class="price-children" id="xray">
+            <div class="price-row price-row--child">
+              <span class="price-name">а) снимок визиограф</span>
+              <span class="price-val">1 000 ₽</span>
+            </div>
+            <div class="price-row price-row--child">
+              <span class="price-name">б) КЛКТ</span>
+              <span class="price-val">3 000 ₽</span>
+            </div>
+            <div class="price-row price-row--child">
+              <span class="price-name">в) ОПТГ</span>
+              <span class="price-val">2 000 ₽</span>
+            </div>
+          </div>
+        </div>
+
+        // АНЕСТЕЗИЯ
+        <div class="price-group" data-cat="anesthesia">
+          <div class="price-group-header">Анестезия</div>
+          <div class="price-row price-row--parent" data-expandable="anesthesia-list">
+            <span class="price-name">Анестезия <span class="expand-arrow">▸</span></span>
+            <span class="price-val">—</span>
+          </div>
+          <div class="price-children" id="anesthesia-list">
+            <div class="price-row price-row--child">
+              <span class="price-name">а) Аппликационная анестезия (Lidoxor 15%)</span>
+              <span class="price-val">100 ₽</span>
+            </div>
+            <div class="price-row price-row--child">
+              <span class="price-name">б) Инфильтрационная / проводниковая</span>
+              <span class="price-val">500 ₽</span>
+            </div>
+          </div>
+        </div>
+
+        //РЕСТАВРАЦИЯ
+        <div class="price-group" data-cat="restoration">
+          <div class="price-group-header">Реставрация зубов</div>
+          <div class="price-row price-row--parent" data-expandable="chew">
+            <span class="price-name">Восстановление жевательной группы зубов <span class="expand-arrow">▸</span></span>
+            <span class="price-val">—</span>
+          </div>
+          <div class="price-children" id="chew">
+            <div class="price-row price-row--child">
+              <span class="price-name">а) разрушение менее 1/2</span>
+              <span class="price-val">5 000 ₽</span>
+            </div>
+            <div class="price-row price-row--child">
+              <span class="price-name">б) разрушение более 1/2</span>
+              <span class="price-val">6 000 ₽</span>
+            </div>
+          </div>
+
+          <div class="price-row price-row--parent" data-expandable="front">
+            <span class="price-name">Реставрация фронтальной группы зубов <span class="expand-arrow">▸</span></span>
+            <span class="price-val">—</span>
+          </div>
+          <div class="price-children" id="front">
+            <div class="price-row price-row--child">
+              <span class="price-name">а) разрушение менее 1/2</span>
+              <span class="price-val">7 000 ₽</span>
+            </div>
+            <div class="price-row price-row--child">
+              <span class="price-name">б) разрушение более 1/2</span>
+              <span class="price-val">8 000 ₽</span>
+            </div>
+          </div>
+
+          <div class="price-row">
+            <span class="price-name">Прокладка из жидкотекучего композита, стеклоиономерного цемента</span>
+            <span class="price-val">1 000 ₽</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Установка титанового, стекловолоконного, внутриканального штифта</span>
+            <span class="price-val">2 000 ₽</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Восстановление культи зуба</span>
+            <span class="price-val">9 000 ₽</span>
+          </div>
+        </div>
+
+        // ЭНДОДОНТИЯ
+        <div class="price-group" data-cat="endodontics">
+          <div class="price-group-header">Эндодонтия (каналы)</div>
+
+          <div class="price-row price-row--parent" data-expandable="canal-proc">
+            <span class="price-name">Прохождение и обработка канала <span class="expand-arrow">▸</span></span>
+            <span class="price-val">—</span>
+          </div>
+          <div class="price-children" id="canal-proc">
+            <div class="price-row price-row--child">
+              <span class="price-name">Однокорневой зуб</span>
+              <span class="price-val">4 000 ₽</span>
+            </div>
+            <div class="price-row price-row--child">
+              <span class="price-name">Двухкорневой зуб</span>
+              <span class="price-val">5 000 ₽</span>
+            </div>
+            <div class="price-row price-row--child">
+              <span class="price-name">Трёхкорневой зуб</span>
+              <span class="price-val">6 000 ₽</span>
+            </div>
+            <div class="price-row price-row--child">
+              <span class="price-name">Четырёхкорневой зуб</span>
+              <span class="price-val">7 000 ₽</span>
+            </div>
+          </div>
+
+          <div class="price-row price-row--parent" data-expandable="canal-fill">
+            <span class="price-name">Пломбирование каналов гутаперчей <span class="expand-arrow">▸</span></span>
+            <span class="price-val">—</span>
+          </div>
+          <div class="price-children" id="canal-fill">
+            <div class="price-row price-row--child">
+              <span class="price-name">Однокорневой зуб</span>
+              <span class="price-val">4 000 ₽</span>
+            </div>
+            <div class="price-row price-row--child">
+              <span class="price-name">Двухкорневой зуб</span>
+              <span class="price-val">5 000 ₽</span>
+            </div>
+            <div class="price-row price-row--child">
+              <span class="price-name">Трёхкорневой зуб</span>
+              <span class="price-val">6 000 ₽</span>
+            </div>
+            <div class="price-row price-row--child">
+              <span class="price-name">Четырёхкорневой зуб</span>
+              <span class="price-val">7 000 ₽</span>
+            </div>
+          </div>
+
+          <div class="price-row">
+            <span class="price-name">Временное пломбирование лекарственными препаратами корневого канала (Calasept, 1 канал)</span>
+            <span class="price-val">1 000 ₽</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Дополнительная медикаментозная обработка канала</span>
+            <span class="price-val">1 000 ₽</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Распломбировка корневого канала</span>
+            <span class="price-val">2 000 ₽</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Удаление внутриканального штифта</span>
+            <span class="price-val">2 000 ₽</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Закрытие перфорации корня (трпоксидент, MTA PRO ROOT)</span>
+            <span class="price-val">1 500 ₽</span>
+          </div>
+        </div>
+
+        //ПРОЧЕЕ
+        <div class="price-group" data-cat="other">
+          <div class="price-group-header">Прочие услуги</div>
+          <div class="price-row">
+            <span class="price-name">Удаление цельнолитой вкладки</span>
+            <span class="price-val">от 2 500 ₽</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Временная пломба</span>
+            <span class="price-val">500 ₽</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  // оборудование
+  <section class="technologies section" id="technologies">
+    <div class="container">
+      <p class="section-label">Технологии</p>
+      <h2 class="section-title">Современное оборудование</h2>
+      <p class="section-sub">Мы инвестируем в передовые технологии, чтобы ваше лечение было точным, быстрым и комфортным</p>
+
+      <div class="tech-grid">
+        <!-- 1. Визиограф -->
+        <div class="tech-card">
+          <div class="tech-photo-wrap">
+            <img src="photos teh/visiogrph.JPG" alt="Визиограф" class="tech-photo">
+          </div>
+          <div class="tech-info">
+            <h3>Визиограф</h3>
+            <p>Цифровой дентальный рентген с минимальной лучевой нагрузкой. Мгновенный снимок высокого разрешения.</p>
+          </div>
+        </div>
+
+        // КЛКТ (3D томограф)
+        <div class="tech-card">
+          <div class="tech-photo-wrap">
+            <img src="photos teh/3d opt.JPG" alt="КЛКТ 3D томограф" class="tech-photo">
+          </div>
+          <div class="tech-info">
+            <h3>КЛКТ (3D томограф)</h3>
+            <p>Конусно-лучевая компьютерная томография — трёхмерная диагностика для точного планирования лечения.</p>
+          </div>
+        </div>
+
+        // Ортопантомограф (ОПТГ)
+        <div class="tech-card">
+          <div class="tech-photo-wrap">
+            <img src="photos teh/3d opt.JPG" alt="Ортопантомограф ОПТГ" class="tech-photo">
+          </div>
+          <div class="tech-info">
+            <h3>Ортопантомограф (ОПТГ)</h3>
+            <p>Панорамный снимок всей зубочелюстной системы. Незаменим для первичной диагностики и планирования лечения.</p>
+          </div>
+        </div>
+
+        //Стоматологический микроскоп
+        <div class="tech-card">
+          <div class="tech-photo-wrap">
+            <img src="photos teh/micro.JPG" alt="Стоматологический микроскоп" class="tech-photo">
+          </div>
+          <div class="tech-info">
+            <h3>Стоматологический микроскоп</h3>
+            <p>Многократное увеличение рабочего поля — точность на уровне микрохирургии при работе с каналами.</p>
+          </div>
+        </div>
+
+    </div>
+  </section>
+
+  // контактная информация
+  <section class="contact section" id="contact">
+    <div class="container">
+      <p class="section-label">Контакты</p>
+      <h2 class="section-title">Свяжитесь с нами</h2>
+      <p class="section-sub">Мы рады ответить на ваши вопросы и помочь с записью</p>
+
+      <div class="contact-cards">
+        <div class="contact-card">
+          <div class="contact-card-ico">📞</div>
+          <h3>Телефон</h3>
+          <a href="tel:+73832134561">+7 (383) 213-45-61</a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-ico">🕐</div>
+          <h3>Режим работы</h3>
+          <p>ПН–ПТ: 09:00–19:00</p>
+          <p>СБ: 09:00–15:00</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-ico">📍</div>
+          <h3>Адрес</h3>
+          <p>г. Новосибирск, Академгородок,<br>ул. Разъездная, 10</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  // нижняя информация
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <div class="logo">
+          <span class="logo-icon">✦</span>
+          <span class="logo-text">Дент<em>Практик</em></span>
+        </div>
+        <p>ООО «Дент-Практик»<br>Стоматологическая клиника</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">О клинике</a>
+        <a href="#staff">Сотрудники</a>
+        <a href="#prices">Цены</a>
+        <a href="#technologies">Технологии</a>
+        <a href="#contact">Контакты</a>
+      </div>
+      <div class="footer-copy">
+        <p>Цены утверждены 01.03.2026</p>
+        <p>г. Новосибирск, Академгородок, ул. Разъездная, 10</p>
+        <p>© 2026 Дент-Практик. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
